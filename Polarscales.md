@@ -1,0 +1,1 @@
+This wiki will cover all the details of how this project is made. 
